@@ -1,0 +1,57 @@
+        body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background-color:#f2f2f2;
+}
+
+body>div{
+    width:350px;
+    padding:20px;
+    border:2px solid black;
+    background:white;
+}
+
+.title{
+    text-align:center;
+    font-size:25px;
+    margin-bottom:20px;
+}
+
+.timer{
+    text-align:center;
+    font-size:35px;
+    border:2px solid black;
+    padding:15px;
+    margin-bottom:20px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+}
+
+.buttons button{
+    padding:8px 12px;
+    cursor:pointer;
+}
+
+.laps{
+    border:2px solid black;
+    height:180px;
+    overflow-y:auto;
+    padding:10px;
+}
+
+.laps ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.laps li{
+    padding:5px 0;
+    border-bottom:1px solid #ccc;
+}
